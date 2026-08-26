@@ -1,16 +1,35 @@
-## Hi there 👋
+# <p align="center">✨ Perfil: João Victor  ✨</p>
+---
+ 
+### 🌸 Sobre Mim
 
-<!--
-**NANA-LOGERR/NANA-LOGERR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante da escola de Programação de Jogos Digitais no **Senac-DF**. Meu foco principal é seguir uma carreira na qual eu  quero 
+ 
+---
+ 
+### 🛠️ Habilidades Técnicas
 
-Here are some ideas to get you started:
+| Criatividade
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Fácil desenvolvimento 
+
+| Observador 
+
+---
+ 
+### 🕯️ Experiência Profissional
+
+* Programação (Senac-DF) 
+---
+### 🌟 Coisas que eu gosto
+
+* Jogos 
+
+* Ler
+
+* Solucionar problemas 
+ 
+---
+  📍 <i>Brasília (DF)  - GO</i>
+</p>
+ 
