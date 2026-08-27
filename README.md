@@ -30,6 +30,6 @@ Sou estudante da escola de Programação de Jogos Digitais no **Senac-DF**. Meu 
 * Solucionar problemas 
  
 ---
-  📍 <i>Brasília (DF)  - GO</i>
+  📍 <i>Brasília  - DF</i>
 </p>
  
